@@ -1,0 +1,54 @@
+header {
+  text-align: center;
+  color: white;
+  padding: 24px 18px;
+  border-radius: 20px;
+
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+
+/* TÍTULO */
+header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+
+/* SUBTÍTULO */
+header p {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* 📱 TABLET */
+@media (min-width: 768px) {
+  header {
+    padding: 30px 24px;
+  }
+
+  header h1 {
+    font-size: 36px;
+  }
+
+  header p {
+    font-size: 16px;
+  }
+}
+
+/* 💻 DESKTOP */
+@media (min-width: 1024px) {
+  header {
+    padding: 36px 30px;
+  }
+
+  header h1 {
+    font-size: 44px;
+  }
+
+  header p {
+    font-size: 18px;
+  }
+}

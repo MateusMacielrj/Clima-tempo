@@ -1,0 +1,97 @@
+/* CONTAINER GERAL */
+.container-previsao {
+  width: 100%;
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Mensagem quando vazio */
+.container-previsao.vazio {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* TÍTULO */
+.container-previsao h3 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* LISTA DOS CARDS */
+.lista-previsao {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+/* CARD DE CADA DIA */
+.card-dia {
+  background: rgba(255,255,255,0.15);
+  border-radius: 16px;
+  padding: 16px 10px;
+  backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.2);
+  transition: 0.3s;
+}
+
+/* Hover bonito */
+.card-dia:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* DIA DA SEMANA */
+.card-dia h4 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* ÍCONE */
+.icone-dia {
+  width: 60px;
+  height: 60px;
+  margin: 6px 0;
+}
+
+/* DESCRIÇÃO */
+.descricao-dia {
+  font-size: 13px;
+  text-transform: capitalize;
+  opacity: 0.9;
+  margin-bottom: 6px;
+}
+
+/* TEMPERATURA */
+.temp-dia {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+/* 📱 TABLET */
+@media (min-width: 768px) {
+  .lista-previsao {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .icone-dia {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+/* 💻 DESKTOP */
+@media (min-width: 1024px) {
+  .lista-previsao {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .container-previsao {
+    padding: 28px;
+  }
+}

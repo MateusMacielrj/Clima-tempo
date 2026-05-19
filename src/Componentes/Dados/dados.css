@@ -1,0 +1,105 @@
+/* CARD PRINCIPAL */
+.card-clima {
+  width: 100%;
+  margin-top: 25px;
+  padding: 26px 22px;
+  border-radius: 22px;
+  text-align: center;
+
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+  transition: 0.3s;
+}
+
+/* Estado inicial */
+.card-clima.vazio {
+  font-size: 15px;
+  opacity: 0.8;
+}
+
+/* Cidade */
+.cidade {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* BLOCO PRINCIPAL */
+.info-principal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 10px 0;
+}
+
+/* TEMPERATURA GIGANTE */
+.temperatura {
+  font-size: 56px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+/* ÍCONE GRANDE */
+.icone-clima {
+  width: 90px;
+  height: 90px;
+}
+
+/* DESCRIÇÃO */
+.descricao {
+  text-transform: capitalize;
+  font-size: 16px;
+  margin: 10px 0 18px;
+  opacity: 0.9;
+}
+
+/* DETALHES */
+.detalhes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+/* TABLET */
+@media (min-width: 768px) {
+  .card-clima {
+    padding: 32px;
+  }
+
+  .temperatura {
+    font-size: 70px;
+  }
+
+  .icone-clima {
+    width: 110px;
+    height: 110px;
+  }
+
+  .detalhes {
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    font-size: 15px;
+  }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+  .card-clima {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .cidade {
+    font-size: 26px;
+  }
+
+  .temperatura {
+    font-size: 80px;
+  }
+}
